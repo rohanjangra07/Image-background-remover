@@ -1,0 +1,5 @@
+streamlit
+rembg[cli]
+pillow
+numpy
+streamlit-image-comparison
